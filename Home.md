@@ -18,5 +18,5 @@ Welcome to the vh-slut_vg wiki!
 * Aldrig utgå ifrån att något har blivit gjort förrän du dubbelkollar det
 * Värdesätt alltid en kollegas feedback, det är positivt att se något med fler ögon och från ett annat perspektiv
 
-##### Notera att alla dokumentation samt webbsida för detta projekt är på svenska
+##### Notera att all dokumentation samt webbsida för detta projekt är på svenska
 
