@@ -7,6 +7,8 @@ Welcome to the vh-slut_vg wiki!
 * Bara addera/ändra uteefter tolkning från issues
 * Ej lita på att originalkreatören har gjort alla issues under "done" innan han gick på semester
 * Navigeringsmenyn ska vara densamma på alla sidor
+* Färger ska gå i blått/gult endast
+* Vald font för projektet ska vara Helvetica
 
 ### Syftet med projektet
 * Ta över efter kollega och lära sig att analysera ett projekt med hjälp av Git och dess verktyg
